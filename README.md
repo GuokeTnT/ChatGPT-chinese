@@ -100,9 +100,6 @@
 ![模型供应商]<img width="1770" height="1215" alt="image" src="https://github.com/user-attachments/assets/1a6aa0e7-586f-4b70-b546-a92e91dfc0fe" />
 
 
-<details>
-<summary>更多截图：自定义名称、模型滚动列表、手动添加、用量、设置</summary>
----
 
 ## 系统要求
 
