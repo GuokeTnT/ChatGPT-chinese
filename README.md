@@ -92,7 +92,7 @@
 
 ### 工作台
 
-![工作台](<img width="1772" height="1317" alt="image" src="https://github.com/user-attachments/assets/df4f8522-123e-4922-a595-379ef29f8dc4" />)
+![工作台]<img width="1770" height="1215" alt="image" src="https://github.com/user-attachments/assets/4b4ad676-5b3a-4c1f-aa12-f8971ea5bf68" />
 
 ### 模型供应商
 
