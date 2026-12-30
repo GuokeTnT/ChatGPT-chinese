@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="docs/screenshots/dashboard.png" alt="ChatGPT 汉化助手工作台" width="860">
+<img width="312" height="117" alt="image" src="https://github.com/user-attachments/assets/5533fd05-f041-4bd9-a5cf-db90f6ca4b37" />
+
 
 # ChatGPT 汉化助手
 
