@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "client": "codex",
+  "recipes": [
+    {
+      "id": "codex-26.1218.14179.0-official-zh-i18n",
+      "version": "26.1218.14179.0",
+      "build": "26.1218.102019",
+      "archive": "resources/webview.asar",
+      "archive_header_sha256": "31d08fe32ce05ca0e00185f0c7319c5428ae8d937f1d627f2e49cb7fc73cb5ff",
+      "executable": "ChatGPT.exe",
+      "executable_marker": "{\"file\":\"resources\\\\webview.asar\",\"alg\":\"SHA256\",\"value\":\"",
+      "title": "Codex 官方中文资源解锁",
+      "summary": "启用客户端自带的官方简体中文资源，并同步 Electron ASAR 完整性校验。只修改独立的用户目录工作副本。",
+      "verification": "byte-verified",
+      "files": [
+        {
+          "path": "webview/assets/async/509236.1786ba97b3.js",
+          "original_sha256": "161402421467ac4f9c05476ffd98cab0d57f232125a9441ad518c28310b70c55",
+          "patched_sha256": "ab3cb6d64e657de7366104dcea61d0dd0bdd8316741990824957ab2ccc16543e",
+          "replacements": [
+            {
+              "find": "D?.get(\"enable_i18n\",!1)",
+              "replace_with": "D?.get(\"enable_i18n\",!0)",
+              "expected_count": 1,
+              "description": "启用本地界面语言加载：enable_i18n 默认开启"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
