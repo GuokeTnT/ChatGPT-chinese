@@ -90,41 +90,20 @@
 
 ### 工作台
 
-![工作台](docs/screenshots/dashboard.png)
+![工作台](<img width="1772" height="1317" alt="image" src="https://github.com/user-attachments/assets/df4f8522-123e-4922-a595-379ef29f8dc4" />)
 
 ### 模型供应商
 
-![模型供应商](docs/screenshots/providers.png)
+![模型供应商](<img width="1772" height="1317" alt="image" src="https://github.com/user-attachments/assets/e4c132cb-d16c-4d3d-8cef-3d554f405307" />
+)
 
 ### 供应商表单
 
-![获取模型后的供应商表单](docs/screenshots/provider-form-fetched.png)
+![获取模型后的供应商表单](<img width="1076" height="1079" alt="image" src="https://github.com/user-attachments/assets/6511fb11-ffce-48e4-854a-ea20a3ca9c89" />
+)
 
 <details>
 <summary>更多截图：自定义名称、模型滚动列表、手动添加、用量、设置</summary>
-
-**为模型设置自定义显示名称**
-
-![自定义模型名称](docs/screenshots/provider-form-rename.png)
-
-**模型超过 6 个时的滚动列表**
-
-![模型滚动列表](docs/screenshots/provider-form-many.png)
-
-**手动添加模型**
-
-![手动添加模型](docs/screenshots/provider-form-manual.png)
-
-**用量统计**
-
-![用量统计](docs/screenshots/usage.png)
-
-**设置与诊断**
-
-![设置与诊断](docs/screenshots/settings.png)
-
-</details>
-
 ---
 
 ## 系统要求
