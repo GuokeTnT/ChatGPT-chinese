@@ -96,13 +96,8 @@
 
 ### 模型供应商
 
-![模型供应商](<img width="1772" height="1317" alt="image" src="https://github.com/user-attachments/assets/e4c132cb-d16c-4d3d-8cef-3d554f405307" />
-)
+![模型供应商]<img width="1770" height="1215" alt="image" src="https://github.com/user-attachments/assets/1a6aa0e7-586f-4b70-b546-a92e91dfc0fe" />
 
-### 供应商表单
-
-![获取模型后的供应商表单](<img width="1076" height="1079" alt="image" src="https://github.com/user-attachments/assets/6511fb11-ffce-48e4-854a-ea20a3ca9c89" />
-)
 
 <details>
 <summary>更多截图：自定义名称、模型滚动列表、手动添加、用量、设置</summary>
