@@ -18,6 +18,8 @@
 > **非官方开源项目**：本项目与 OpenAI 无关联，也未获其背书。请仅从本仓库 Releases 下载成品并核对 SHA-256。模型供应商由你自行选择，API 费用由相应服务商收取。
 
 ---
+**汉化交流群：https://eztalk.cc/docs/doc-dny1rvyxrcu1
+
 
 ## 简介
 
